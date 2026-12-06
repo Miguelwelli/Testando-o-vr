@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "regions": ["gru1"],
+  "functions": {
+    "app/api/admin/discovery/route.ts": {
+      "maxDuration": 60
+    },
+    "app/api/cron/discovery/route.ts": {
+      "maxDuration": 60
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/cron/discovery",
+      "schedule": "0 3 * * *"
+    }
+  ]
+}

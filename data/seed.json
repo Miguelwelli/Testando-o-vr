@@ -1,0 +1,178 @@
+{
+  "settings": {
+    "discoveryEnabled": true,
+    "discoveryIntervalHours": 6,
+    "lastDiscoveryAt": null
+  },
+  "discoveryRuns": [],
+  "items": [
+    {
+      "id": "demo-neon-drift",
+      "title": "Neon Drift",
+      "subtitle": "Velocidade sem limites",
+      "category": "games",
+      "description": "Uma experiência de corrida futurista criada para demonstrar o catálogo. Este é um item de exemplo: cadastre um jogo real e o link de download no painel administrativo.",
+      "version": "1.0",
+      "size": "—",
+      "platform": "PS4",
+      "coverImage": "/images/cover-game.jpg",
+      "downloadUrl": "",
+      "sourceUrl": "",
+      "featured": true,
+      "status": "published",
+      "downloads": 0,
+      "source": "manual",
+      "tags": [
+        "Corrida",
+        "Demo"
+      ],
+      "isDemo": true,
+      "createdAt": "2026-12-01T12:00:00.000Z",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "id": "demo-astral-frontier",
+      "title": "Astral Frontier",
+      "subtitle": "Explore o desconhecido",
+      "category": "games",
+      "description": "Arte conceitual de uma aventura espacial. Item demonstrativo do catálogo, pronto para ser substituído por um título real no painel.",
+      "version": "Demo",
+      "size": "—",
+      "platform": "PS4",
+      "coverImage": "/images/cover-space.jpg",
+      "downloadUrl": "",
+      "sourceUrl": "",
+      "featured": false,
+      "status": "published",
+      "downloads": 0,
+      "source": "manual",
+      "tags": [
+        "Aventura",
+        "Demo"
+      ],
+      "isDemo": true,
+      "createdAt": "2026-12-01T12:00:00.000Z",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "id": "demo-aurora-blue",
+      "title": "Aurora Blue",
+      "subtitle": "Um novo brilho para o menu",
+      "category": "themes",
+      "description": "Tema demonstrativo com aurora, montanhas e gradientes em azul e violeta. Substitua a arte e o link pelo seu tema no painel.",
+      "version": "1.0",
+      "size": "2 MB",
+      "platform": "PS4",
+      "coverImage": "/images/cover-theme.jpg",
+      "downloadUrl": "",
+      "sourceUrl": "",
+      "featured": true,
+      "status": "published",
+      "downloads": 0,
+      "source": "manual",
+      "tags": [
+        "Aurora",
+        "Minimalista"
+      ],
+      "isDemo": true,
+      "createdAt": "2026-12-02T12:00:00.000Z",
+      "updatedAt": "2026-12-02T12:00:00.000Z"
+    },
+    {
+      "id": "demo-sunset-grid",
+      "title": "Sunset Grid",
+      "subtitle": "Retrô e neon",
+      "category": "themes",
+      "description": "Uma combinação de cores quentes e linhas de grade para transformar a tela inicial do console. Item de demonstração.",
+      "version": "1.0",
+      "size": "3 MB",
+      "platform": "PS4",
+      "coverImage": "/images/cover-synthwave.jpg",
+      "downloadUrl": "",
+      "sourceUrl": "",
+      "featured": false,
+      "status": "published",
+      "downloads": 0,
+      "source": "manual",
+      "tags": [
+        "Retrô",
+        "Neon"
+      ],
+      "isDemo": true,
+      "createdAt": "2026-12-02T12:00:00.000Z",
+      "updatedAt": "2026-12-02T12:00:00.000Z"
+    },
+    {
+      "id": "orbis-toolbox",
+      "title": "Orbis Toolbox",
+      "subtitle": "Ferramentas para desenvolvedores",
+      "category": "homebrew",
+      "description": "Toolbox open source para explorar e depurar projetos no ecossistema do PlayStation 4. O link leva ao repositório oficial do projeto.",
+      "version": "GitHub",
+      "size": "—",
+      "platform": "PS4",
+      "coverImage": "/images/cover-homebrew.jpg",
+      "downloadUrl": "https://github.com/OpenOrbIS/Orbis-Toolbox/releases/latest",
+      "sourceUrl": "https://github.com/OpenOrbIS/Orbis-Toolbox",
+      "featured": true,
+      "status": "published",
+      "downloads": 0,
+      "source": "manual",
+      "tags": [
+        "Ferramentas",
+        "Open source"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-03T12:00:00.000Z",
+      "updatedAt": "2026-12-03T12:00:00.000Z"
+    },
+    {
+      "id": "ps4-payload-sdk",
+      "title": "PS4 Payload SDK",
+      "subtitle": "Base para projetos homebrew",
+      "category": "homebrew",
+      "description": "SDK open source para auxiliar no desenvolvimento de payloads para PlayStation 4. Consulte a documentação oficial antes de instalar.",
+      "version": "GitHub",
+      "size": "—",
+      "platform": "PS4",
+      "coverImage": "/images/cover-homebrew.jpg",
+      "downloadUrl": "https://github.com/OpenOrbIS/ps4-payload-sdk/archive/refs/heads/master.zip",
+      "sourceUrl": "https://github.com/OpenOrbIS/ps4-payload-sdk",
+      "featured": false,
+      "status": "published",
+      "downloads": 0,
+      "source": "manual",
+      "tags": [
+        "SDK",
+        "Desenvolvimento"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-03T12:00:00.000Z",
+      "updatedAt": "2026-12-03T12:00:00.000Z"
+    },
+    {
+      "id": "ps4-debugger",
+      "title": "PS4 Debugger",
+      "subtitle": "Depuração de projetos",
+      "category": "homebrew",
+      "description": "Projeto open source de depuração para o PlayStation 4. Disponível no repositório oficial da comunidade OpenOrbIS.",
+      "version": "GitHub",
+      "size": "—",
+      "platform": "PS4",
+      "coverImage": "/images/cover-homebrew.jpg",
+      "downloadUrl": "https://github.com/OpenOrbIS/ps4debug/archive/refs/heads/master.zip",
+      "sourceUrl": "https://github.com/OpenOrbIS/ps4debug",
+      "featured": false,
+      "status": "published",
+      "downloads": 0,
+      "source": "manual",
+      "tags": [
+        "Debug",
+        "Open source"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-04T12:00:00.000Z",
+      "updatedAt": "2026-12-04T12:00:00.000Z"
+    }
+  ]
+}
